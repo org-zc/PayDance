@@ -168,7 +168,7 @@ useModalDialog({
 
 <template>
   <!-- eslint-disable vuejs-accessibility/click-events-have-key-events, vuejs-accessibility/no-static-element-interactions -->
-  <div class="app-window" :aria-label="appName">
+  <div class="app-window privacy-frost" :aria-label="appName">
     <div class="app-window__base" :inert="hasActiveModal">
       <WindowTitlebar
         :always-on-top="alwaysOnTop"

@@ -3,8 +3,8 @@
 //
 // Additional terms: see /legal/ADDITIONAL_TERMS.md
 
-export const appName = "薪跳";
-export const appEnglishName = "PayDance";
+export const appName = "雾滴收入看板";
+export const appEnglishName = "Mist Earnings";
 export const appTagline = "桌面实时工资看板";
 export const appVersion = __PAYDANCE_VERSION__;
 export const appAuthor = "Mr.Baoboer";

@@ -19,16 +19,6 @@ defineProps<{
 <template>
   <header class="web-preview__topbar" :aria-label="t('web.topbarAriaLabel')">
     <a class="web-preview__brand" :href="productHomepageUrl">
-      <img
-        class="web-preview__brand-logo"
-        :src="productLogoUrl"
-        alt=""
-        aria-hidden="true"
-        width="52"
-        height="52"
-        decoding="async"
-        fetchpriority="high"
-      />
       <span>{{ appName }} {{ appEnglishName }}</span>
     </a>
     <div class="web-preview__topbar-right">

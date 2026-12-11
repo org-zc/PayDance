@@ -85,7 +85,7 @@ const handleOpacityMenu = (event: MouseEvent) => {
 
 <template>
   <div
-    class="mini-window"
+    class="mini-window privacy-frost"
     :class="{ 'is-opaque': isOpaque, 'is-transparent': isTransparent }"
     :style="panelStyle"
     role="button"
